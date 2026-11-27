@@ -7,7 +7,7 @@ class Monstre(Personnage):
     """Un monstre inflige des dégâts aléatoires entre degats_min et degats_max."""
 
     def __init__(self, nom: str, pv: int, degats_min: int, degats_max: int) -> None:
-        # À COMPLÉTER
+        super
         pass
 
     def get_degats_max(self) -> int:
