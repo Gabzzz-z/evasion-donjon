@@ -2,8 +2,8 @@
 
 Binôme : Gabin BARBOT-MESMIN (A) - Marlon LUCAT NOM (B)
 Outil(s) d'IA utilisé(s) : Copilot dans VS Code et Gemini pro dans le navigateur pour aide a la compréhension
-**AGENTS.md donné à l'IA (OBLIGATOIRE)** : comment ? (ex. lu automatiquement par Copilot / copié en CLAUDE.md /
-collé au début de chaque conversation ChatGPT)
+**AGENTS.md donné à l'IA (OBLIGATOIRE)** : lu automatiquement par Copilot dans VScode et copié au début de chaque conversation dans Gemini
+collé au début de chaque conversation ChatGPT
 
 > Une entrée par échange **significatif** avec l'IA, écrite **au fil de l'eau** et committée avec le code
 > concerné. Le plus important : ce que vous avez **gardé**, **rejeté**, **vérifié** et **appris**.
