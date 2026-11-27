@@ -8,7 +8,7 @@ class Archer(Personnage):
 
     def __init__(self, nom: str, pv: int, dexterite: float, fleches: int) -> None:
         # À COMPLÉTER (s'inspirer du constructeur de Guerrier)
-        #test pour travail collaboratif
+        #test 
         # dexterite : probabilité de toucher, dans ]0, 1]
         pass
 
