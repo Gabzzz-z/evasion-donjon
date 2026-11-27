@@ -1,6 +1,7 @@
 """Tests : lancer « python tests.py ». À compléter avec VOS propres tests (au moins un par classe)."""
 from guerrier import Guerrier
 from magicien import Magicien
+from archer import Archer
 
 conan = Guerrier("Conan", 40, 6)
 conan.subir_degats(5)
@@ -14,6 +15,11 @@ assert merlin.attaquer() == 12 and merlin.attaquer() == 12
 assert merlin.attaquer() == 2     # plus assez de mana : coup de bâton
 merlin.boire_potion()
 assert merlin.get_mana() == 12
+
+benoit = Archer("Benoît", 40, 0.8, 15)
+assert benoit.get_fleches() == 15
+assert benoit.attaquer() in [0, 10]  # selon que le tir touche ou pas
+
 
 # À COMPLÉTER : des tests pour Archer, Monstre, Labyrinthe...
 
