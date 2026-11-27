@@ -1,4 +1,5 @@
-"""Tests : lancer « python tests.py ». À compléter avec VOS propres tests (au moins un par classe)."""
+#Tests : lancer « python tests.py ». À compléter avec VOS propres tests (au moins un par classe).
+
 from guerrier import Guerrier
 from magicien import Magicien
 from archer import Archer
@@ -18,7 +19,7 @@ assert merlin.get_mana() == 12
 
 benoit = Archer("Benoît", 40, 0.8, 15)
 assert benoit.get_fleches() == 15
-assert benoit.attaquer() in [0, 10]  # selon que le tir touche ou pas
+assert benoit.attaquer() in [0, 10]   # selon que le tir touche ou pas
 
 
 # À COMPLÉTER : des tests pour Archer, Monstre, Labyrinthe...

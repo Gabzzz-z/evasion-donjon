@@ -16,8 +16,7 @@ class Guerrier(Personnage):
         return self._armure
         
 
-    def attaquer(self) -> int:
-        self._attaquer (self._force) # À COMPLÉTER : le guerrier inflige autant de dégâts que sa force
+    def attaquer(self) -> int: # À COMPLÉTER : le guerrier inflige autant de dégâts que sa force
         return self._force 
 
     def subir_degats(self, degats: int) -> None:
