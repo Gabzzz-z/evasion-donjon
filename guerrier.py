@@ -21,12 +21,11 @@ class Guerrier(Personnage):
         return self._force 
 
     def subir_degats(self, degats: int) -> None:
-        if degats < 0 :
+        degats_reduits = degats - self._armure
+        if degats_reduits <= 0:
             return 0 
         else :
-            degats_reduits = degats - self._armure
-    
-            return super().subir_degats(degats_reduits)
+            super().subir_degats(degats_reduits)
     # À COMPLÉTER : l'armure réduit les dégâts de self._armure (jamais de dégâts négatifs !),
         # puis on appelle la méthode du parent : super().subir_degats(...)
         
