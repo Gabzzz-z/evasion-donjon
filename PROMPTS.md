@@ -32,7 +32,22 @@ Oui, tu peux provisoirement le laisser pour pouvoir exécuter le fichier, mais l
 - **Difficulté rencontrée et comment je l'ai résolue** :
 
 ---
-## Entrée 3 - 2026-05-27 - Utilité de pass(auteur : A )
+## Entrée 3 - 2026-05-27 - Utilité de pass(auteur : B )
+j'ai pas utilisé l'IA pour compléter la classe archer
+
+
+- **Objectif** : 
+- **Prompt** (copier le prompt exact) :
+  ```
+  ...
+  ```Donc je peux le laisser ?
+- **Résultat** : ce que l'IA a produit (résumé, fichiers modifiés)
+- **Gardé / rejeté** : ce que j'ai accepté, ce que j'ai refusé, et pourquoi
+- **Vérifié** : comment j'ai vérifié (assert, partie jouée, débogueur...)
+- **Appris** : ce que j'ai compris grâce à cet échange
+
+---
+## Entrée 4 - 2026-05-27 - Utilité de pass(auteur : A )
 
 - **Objectif** : 
 - **Prompt** (copier le prompt exact) :
